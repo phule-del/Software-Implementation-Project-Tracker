@@ -1,0 +1,4 @@
+Decision ID,Date,Decision,Reason,Decision Owner,Impacted Area
+DEC-001,2026-02-12,Use a phased implementation approach,Provides stage gates and clearer accountability,Project Sponsor,Overall plan
+DEC-002,2026-03-02,Require design review before configuration baseline,Confirms requirements and solution alignment,Project Sponsor,Build phase
+DEC-003,2026-03-27,Use formal test entry criteria before execution,Improves test readiness and traceability,Project Manager,Testing

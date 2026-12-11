@@ -1,0 +1,13 @@
+Resource,Role,Primary Workstream,Planned Allocation (%),Notes
+Project Manager,Project Manager,Governance and coordination,60,Coordinates plan status risks issues and reporting
+Business Analyst,Business Analyst,Requirements and process mapping,70,Requirements and stakeholder workshops
+Solution Architect,Solution Architect,Architecture and design,50,Design review and technical guidance
+Technical Lead,Technical Lead,Configuration and deployment,80,Technical delivery coordination
+Implementation Consultant,Implementation Consultant,CRM configuration,80,Core module configuration
+Integration Developer,Integration Developer,System integration,70,Interface development and validation
+Data Analyst,Data Analyst,Data preparation,60,Migration templates cleansing and validation
+QA Lead,QA Lead,Test management,60,Test strategy and defect triage
+QA Analyst,QA Analyst,Test execution,80,Functional and integration testing
+Business Owner,Business Owner,UAT and business acceptance,30,User validation and acceptance
+Training Coordinator,Training Coordinator,Training and adoption,40,Training materials and sessions
+Support Lead,Support Lead,Hypercare and handover,30,Post-deployment support readiness

@@ -1,0 +1,9 @@
+Milestone ID,Milestone,Phase,Baseline Date,Status
+M1,Project initiation approved,Initiation,2026-02-12,Completed
+M2,Requirements and design signed off,Planning & Design,2026-03-02,Completed
+M3,Configuration and build completed,Configuration & Build,2026-03-27,In Progress
+M4,Testing and UAT signed off,Testing & Validation,2026-04-16,Not Started
+M5,Production deployment and closure,Deployment & Closure,2026-04-30,Not Started
+M6,Development environment ready,Configuration & Build,2026-03-05,Completed
+M7,System test cycle completed,Testing & Validation,2026-04-10,Not Started
+M8,Production readiness approved,Deployment & Closure,2026-04-23,Not Started

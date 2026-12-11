@@ -1,0 +1,3 @@
+Change ID,Date Raised,Change Request,Reason,Impact Assessment,Decision,Approver,Status
+CR-001,2026-03-12,Add one additional CRM report field,User reporting requirement,Potential configuration and test effort increase,Pending sponsor review,Project Sponsor,Under Review
+CR-002,2026-03-19,Re-sequence data validation before integration test,Reduce downstream test risk,No baseline change proposed; sequence adjustment only,Accepted for simulation,Project Manager,Accepted
